@@ -50,7 +50,7 @@ EOT
         v.xml_format == null || (contains(["rawxml", "xml"], v.xml_format))
       )
     ])
-    error_message = "must be one of: rawxml, xml"
+    error_message = "must be one of: \"rawxml\", \"xml\""
   }
   # Note: 2 additional provider-side validators are enforced at apply time but not mirrored as validation{} blocks here (bespoke or non-mechanically-translatable).
 }
